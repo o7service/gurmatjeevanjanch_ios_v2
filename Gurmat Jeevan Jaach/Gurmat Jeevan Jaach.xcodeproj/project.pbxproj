@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		FA895EC12E9CDC5E008DEE8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA895EA62E9CDC5B008DEE8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA895EAD2E9CDC5B008DEE8E;
+			remoteInfo = "Gurmat Jeevan Jaach";
+		};
+		FA895ECB2E9CDC5E008DEE8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA895EA62E9CDC5B008DEE8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA895EAD2E9CDC5B008DEE8E;
+			remoteInfo = "Gurmat Jeevan Jaach";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FA895EAE2E9CDC5B008DEE8E /* Gurmat Jeevan Jaach.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Gurmat Jeevan Jaach.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA895EC02E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Gurmat Jeevan JaachTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA895ECA2E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Gurmat Jeevan JaachUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		FA895EB02E9CDC5B008DEE8E /* Gurmat Jeevan Jaach */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Gurmat Jeevan Jaach";
+			sourceTree = "<group>";
+		};
+		FA895EC32E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Gurmat Jeevan JaachTests";
+			sourceTree = "<group>";
+		};
+		FA895ECD2E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Gurmat Jeevan JaachUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA895EAB2E9CDC5B008DEE8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA895EBD2E9CDC5E008DEE8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA895EC72E9CDC5E008DEE8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FA895EA52E9CDC5B008DEE8E = {
+			isa = PBXGroup;
+			children = (
+				FA895EB02E9CDC5B008DEE8E /* Gurmat Jeevan Jaach */,
+				FA895EC32E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests */,
+				FA895ECD2E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests */,
+				FA895EAF2E9CDC5B008DEE8E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA895EAF2E9CDC5B008DEE8E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA895EAE2E9CDC5B008DEE8E /* Gurmat Jeevan Jaach.app */,
+				FA895EC02E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests.xctest */,
+				FA895ECA2E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FA895EAD2E9CDC5B008DEE8E /* Gurmat Jeevan Jaach */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA895ED42E9CDC5E008DEE8E /* Build configuration list for PBXNativeTarget "Gurmat Jeevan Jaach" */;
+			buildPhases = (
+				FA895EAA2E9CDC5B008DEE8E /* Sources */,
+				FA895EAB2E9CDC5B008DEE8E /* Frameworks */,
+				FA895EAC2E9CDC5B008DEE8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FA895EB02E9CDC5B008DEE8E /* Gurmat Jeevan Jaach */,
+			);
+			name = "Gurmat Jeevan Jaach";
+			packageProductDependencies = (
+			);
+			productName = "Gurmat Jeevan Jaach";
+			productReference = FA895EAE2E9CDC5B008DEE8E /* Gurmat Jeevan Jaach.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA895EBF2E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA895ED72E9CDC5E008DEE8E /* Build configuration list for PBXNativeTarget "Gurmat Jeevan JaachTests" */;
+			buildPhases = (
+				FA895EBC2E9CDC5E008DEE8E /* Sources */,
+				FA895EBD2E9CDC5E008DEE8E /* Frameworks */,
+				FA895EBE2E9CDC5E008DEE8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA895EC22E9CDC5E008DEE8E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FA895EC32E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests */,
+			);
+			name = "Gurmat Jeevan JaachTests";
+			packageProductDependencies = (
+			);
+			productName = "Gurmat Jeevan JaachTests";
+			productReference = FA895EC02E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FA895EC92E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA895EDA2E9CDC5E008DEE8E /* Build configuration list for PBXNativeTarget "Gurmat Jeevan JaachUITests" */;
+			buildPhases = (
+				FA895EC62E9CDC5E008DEE8E /* Sources */,
+				FA895EC72E9CDC5E008DEE8E /* Frameworks */,
+				FA895EC82E9CDC5E008DEE8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA895ECC2E9CDC5E008DEE8E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FA895ECD2E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests */,
+			);
+			name = "Gurmat Jeevan JaachUITests";
+			packageProductDependencies = (
+			);
+			productName = "Gurmat Jeevan JaachUITests";
+			productReference = FA895ECA2E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA895EA62E9CDC5B008DEE8E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					FA895EAD2E9CDC5B008DEE8E = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					FA895EBF2E9CDC5E008DEE8E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = FA895EAD2E9CDC5B008DEE8E;
+					};
+					FA895EC92E9CDC5E008DEE8E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = FA895EAD2E9CDC5B008DEE8E;
+					};
+				};
+			};
+			buildConfigurationList = FA895EA92E9CDC5B008DEE8E /* Build configuration list for PBXProject "Gurmat Jeevan Jaach" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FA895EA52E9CDC5B008DEE8E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FA895EAF2E9CDC5B008DEE8E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA895EAD2E9CDC5B008DEE8E /* Gurmat Jeevan Jaach */,
+				FA895EBF2E9CDC5E008DEE8E /* Gurmat Jeevan JaachTests */,
+				FA895EC92E9CDC5E008DEE8E /* Gurmat Jeevan JaachUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA895EAC2E9CDC5B008DEE8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA895EBE2E9CDC5E008DEE8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA895EC82E9CDC5E008DEE8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA895EAA2E9CDC5B008DEE8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA895EBC2E9CDC5E008DEE8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA895EC62E9CDC5E008DEE8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FA895EC22E9CDC5E008DEE8E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA895EAD2E9CDC5B008DEE8E /* Gurmat Jeevan Jaach */;
+			targetProxy = FA895EC12E9CDC5E008DEE8E /* PBXContainerItemProxy */;
+		};
+		FA895ECC2E9CDC5E008DEE8E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA895EAD2E9CDC5B008DEE8E /* Gurmat Jeevan Jaach */;
+			targetProxy = FA895ECB2E9CDC5E008DEE8E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA895ED22E9CDC5E008DEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FA895ED32E9CDC5E008DEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FA895ED52E9CDC5E008DEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gurmat-Jeevan-Jaach.Gurmat-Jeevan-Jaach";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA895ED62E9CDC5E008DEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gurmat-Jeevan-Jaach.Gurmat-Jeevan-Jaach";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA895ED82E9CDC5E008DEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gurmat-Jeevan-Jaach.Gurmat-Jeevan-JaachTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Gurmat Jeevan Jaach.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Gurmat Jeevan Jaach";
+			};
+			name = Debug;
+		};
+		FA895ED92E9CDC5E008DEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gurmat-Jeevan-Jaach.Gurmat-Jeevan-JaachTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Gurmat Jeevan Jaach.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Gurmat Jeevan Jaach";
+			};
+			name = Release;
+		};
+		FA895EDB2E9CDC5E008DEE8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gurmat-Jeevan-Jaach.Gurmat-Jeevan-JaachUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Gurmat Jeevan Jaach";
+			};
+			name = Debug;
+		};
+		FA895EDC2E9CDC5E008DEE8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQSM8JQ2DG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Gurmat-Jeevan-Jaach.Gurmat-Jeevan-JaachUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Gurmat Jeevan Jaach";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FA895EA92E9CDC5B008DEE8E /* Build configuration list for PBXProject "Gurmat Jeevan Jaach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA895ED22E9CDC5E008DEE8E /* Debug */,
+				FA895ED32E9CDC5E008DEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA895ED42E9CDC5E008DEE8E /* Build configuration list for PBXNativeTarget "Gurmat Jeevan Jaach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA895ED52E9CDC5E008DEE8E /* Debug */,
+				FA895ED62E9CDC5E008DEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA895ED72E9CDC5E008DEE8E /* Build configuration list for PBXNativeTarget "Gurmat Jeevan JaachTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA895ED82E9CDC5E008DEE8E /* Debug */,
+				FA895ED92E9CDC5E008DEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA895EDA2E9CDC5E008DEE8E /* Build configuration list for PBXNativeTarget "Gurmat Jeevan JaachUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA895EDB2E9CDC5E008DEE8E /* Debug */,
+				FA895EDC2E9CDC5E008DEE8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FA895EA62E9CDC5B008DEE8E /* Project object */;
+}
